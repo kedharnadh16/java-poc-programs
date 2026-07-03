@@ -10,8 +10,7 @@ public class Test2 {
 	public static void main(String[] args) {
 		
 		System.out.println("hello");
-		Test2 t1=new Test2();
-	   t1.hello();
+		
 	   
 		  
 

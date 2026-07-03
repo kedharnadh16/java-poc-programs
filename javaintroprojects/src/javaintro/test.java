@@ -1,4 +1,4 @@
-package javaintro;
+  package javaintro;
 
 class A {
 	B b;
