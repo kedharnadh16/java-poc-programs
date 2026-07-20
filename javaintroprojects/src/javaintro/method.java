@@ -34,6 +34,7 @@ public class method {
 
 	void method23() {
 		System.out.println("welcome to instance3");
+		method1();
 	
 
 	}

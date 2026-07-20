@@ -3,7 +3,7 @@ package mypersonal;
 public class conditions3 {
 
 	public static void main(String[] args) {
-	int a=11;
+	int a=40;
 	 if(a>=60) {
 		System.out.println("apply pension");
 	}

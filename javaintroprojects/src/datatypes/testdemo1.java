@@ -16,7 +16,7 @@ public class testdemo1 {
 
 		System.out.println("empname:" + ename);
 		System.out.println("emphiredate:" + hiredate);
-		System.out.println("emp:" + exp);
+		System.out.println("empexp:" + exp);
 		System.out.println("anualsalry:" + anualsalary);
 		System.out.println("anualbonus:" + bonus);
 		System.out.println("totalsalary:" + totalsalary);
