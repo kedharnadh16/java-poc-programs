@@ -8,7 +8,7 @@ public class personalLoan extends  LoanImpl{
 	public static void main(String[] args) {
 		System.out.println(" Welcome to  PERSONAL Banking Loan");
 
-		personalLoan p = new personalLoan();
+		loan p = new personalLoan();
 //		 LoanImpl p=new  LoanImpl();
 		 
 		

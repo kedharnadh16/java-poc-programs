@@ -4,7 +4,7 @@ public class carLoan extends LoanImpl {public static void main(String[] args) {
 	System.out.println(" Welcome to car  Loan");
 
 //	LoanImpl p = new LoanImpl();
-	carLoan c=new carLoan();
+	loan c=new carLoan();
 	
 	boolean validPhn = c.isvalidPhn();
 	boolean validAdhar=c.isvalidAdhar();

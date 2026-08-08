@@ -2,32 +2,32 @@ package com.oops;
 
 import java.util.Scanner;
 
-public class LoanImpl {
+public class LoanImpl implements loan {
 
 	static Scanner sc = new Scanner(System.in);
 
-	String getCoustomerInfo() {
+	 public String getCoustomerInfo() {
 		System.out.println(" enter your name");
 		String name = sc.next();
 		return name;
 
 	}
 
-	int getcoustomerAge() {
+public	int getcoustomerAge() {
 		System.out.println("Enter your  Age");
 		int age = sc.nextInt();
 		return age;
 
 	}
 
-	double getSalaryInfo() {
+public 	double getSalaryInfo() {
 		System.out.println(" Enter Your Salary");
 		double sal = sc.nextDouble();
 		return sal;
 
 	}
 
-	int cibilInfo() {
+public	int cibilInfo() {
 		System.out.println("Enter your cibil info");
 		int cibil = sc.nextInt();
 		return cibil;
@@ -35,7 +35,7 @@ public class LoanImpl {
 	}
 
 
-	double getRoi() {
+public	double getRoi() {
 		double roi = 12;
 		int cibil = cibilInfo();
 
@@ -62,7 +62,7 @@ public class LoanImpl {
 
 	}
 
-	boolean isvalidPhn() {
+public	boolean isvalidPhn() {
 		System.out.println(" enter your phn number :");
 		String phn = sc.next();
 		boolean isvalid = phn.matches("^[6-9][0-9]{9}$");
@@ -70,7 +70,7 @@ public class LoanImpl {
 		return isvalid;
 	}
 	
-	boolean isvalidAdhar() {
+public	boolean isvalidAdhar() {
 		System.out.println(" enter your Adharnumber :");
 		String adhar=sc.next();
 		
@@ -78,7 +78,7 @@ public class LoanImpl {
 		 return isadharvalid;
 	}
 	
-	boolean isvalidPan() {
+public	boolean isvalidPan() {
 		System.out.println("entner your pan number: ");
 		String pan=sc.next();
 		boolean ispanvalid=pan.matches("^[A-Z]{5}[0-9]{4}[A-Z]{1}$");

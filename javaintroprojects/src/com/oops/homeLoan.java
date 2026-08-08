@@ -70,7 +70,7 @@ public class homeLoan extends LoanImpl {
 //	by using parent reference and parent object we can call 
 //		--parent class functionalities only
 
-		homeLoan p = new homeLoan();//child reference with child object
+	loan p = new homeLoan();//child reference with child object
 //		we can call parent class functionalities and child class functionalities
 
 //		LoanImpl p = new homeLoan();// parent class child reference
